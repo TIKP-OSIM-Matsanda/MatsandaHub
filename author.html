@@ -1,0 +1,297 @@
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#071426">
+
+    <title>About the Author</title>
+
+    <style>
+        /* =========================
+           GLOBAL
+        ========================= */
+
+        :root {
+            --background: #071426;
+            --surface: #0d2038;
+            --primary: #3b82f6;
+            --primary-light: #60a5fa;
+            --text: #e5edf8;
+            --muted: #94a9c4;
+            --border: rgba(148, 169, 196, 0.15);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.7;
+
+            color: var(--text);
+
+            background:
+                radial-gradient(
+                    circle at top right,
+                    rgba(37, 99, 235, 0.15),
+                    transparent 40%
+                ),
+                var(--background);
+        }
+
+        /* =========================
+           MAIN CONTENT
+        ========================= */
+
+        .container {
+            width: 100%;
+            max-width: 760px;
+
+            margin: auto;
+            padding: 70px 24px;
+        }
+
+        .label {
+            display: inline-block;
+
+            margin-bottom: 12px;
+
+            color: var(--primary-light);
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .title {
+            font-size: clamp(30px, 5vw, 42px);
+            line-height: 1.2;
+            margin-bottom: 16px;
+        }
+
+        .description {
+            color: var(--muted);
+            font-size: 15px;
+            margin-bottom: 35px;
+        }
+
+        /* =========================
+           CONTENT CARD
+        ========================= */
+
+        .card {
+            background: linear-gradient(
+                145deg,
+                #102744,
+                var(--surface)
+            );
+
+            border: 1px solid var(--border);
+            border-radius: 14px;
+
+            padding: 28px;
+            margin-bottom: 20px;
+
+            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.15);
+        }
+
+        .card h2 {
+            font-size: 18px;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .author-name {
+            color: var(--primary-light);
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+
+        .author-role {
+            font-size: 13px;
+            color: var(--muted);
+            margin-bottom: 18px;
+        }
+
+        /* =========================
+           COPYRIGHT
+        ========================= */
+
+        .copyright {
+            background: rgba(59, 130, 246, 0.06);
+
+            border: 1px solid var(--border);
+            border-radius: 12px;
+
+            padding: 22px;
+            margin-top: 25px;
+        }
+
+        .copyright h2 {
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+
+        .copyright p {
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        /* =========================
+           FOOTER
+        ========================= */
+
+        footer {
+            padding: 22px;
+            text-align: center;
+
+            border-top: 1px solid var(--border);
+
+            color: var(--muted);
+            font-size: 12px;
+        }
+
+        /* =========================
+           RESPONSIVE
+        ========================= */
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 45px 20px;
+            }
+
+            .card {
+                padding: 22px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- PAGE INTRODUCTION -->
+
+        <span class="label">INFORMATION</span>
+
+        <h1 class="title">
+            About the Author
+        </h1>
+
+        <p class="description">
+            Informasi mengenai pembuat dan hak cipta
+            dari website ini.
+        </p>
+
+
+        <!-- AUTHOR INFORMATION -->
+
+        <section class="card">
+
+            <h2>Author Information</h2>
+
+            <div class="author-name">
+                Aqmar Rafisky M. - From TIKP OSIM Matsanda
+            </div>
+
+            <div class="author-role">
+                Group Developer
+            </div>
+
+            <p>
+                Website ini dikembangkan dan dikelola
+                secara bersama sama oleh pembuatnya dan anggota lain tim TIKP OSIM Matsanda.
+
+                Proyek ini dibuat dengan tujuan menyediakan
+                Akses mudah ke beberapa layanan digital yang disediakan MTs Negeri 2 Kota Semarang.
+            </p>
+
+        </section>
+
+
+        <!-- WEBSITE INFORMATION -->
+
+        <section class="card">
+
+            <h2>Website Information</h2>
+
+            <p>
+                Website ini merupakan bagian dari proyek
+                digital yang dikembangkan secara berkelompok oleh OSIM Matsanda seksi bidang
+                Teknologi Informasi Komunikasi dan Publikasi (TIKP) dengan bantuan Asisten AI.
+
+                Informasi, konten, dan fitur yang tersedia
+                dibuat sesuai dengan tujuan serta kebutuhan
+                proyek.
+            </p>
+
+        </section>
+
+
+        <!-- COPYRIGHT INFORMATION -->
+
+        <section class="copyright">
+
+            <h2>Copyright Notice</h2>
+
+            <p>
+                © <span id="year"></span> OSIM Matsanda.
+                All Rights Reserved.<br>
+                <br>
+
+                Desain tata letak, struktur antarmuka, dan konsep visual website ini
+                dapat digunakan, diadaptasi, maupun dimodifikasi
+                oleh pengembang lain untuk keperluan proyek mereka.<br>
+
+                Namun, aset visual seperti logo, gambar, ilustrasi, ikon khusus,
+                dan elemen grafis milik pembuat tetap dilindungi hak cipta dan
+                tidak boleh disalin, didistribusikan, atau digunakan kembali
+                tanpa izin dari pemiliknya.<br>
+                
+                Penggunaan desain tidak berarti memberikan hak kepemilikan atas
+                aset maupun identitas visual asli website ini.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+        © <span id="footer-year"></span>
+        OSIM Matsanda. All Rights Reserved.
+    </footer>
+
+
+    <!-- AUTOMATIC YEAR -->
+
+    <script>
+        const year = new Date().getFullYear();
+
+        document.getElementById("year").textContent = year;
+        document.getElementById("footer-year").textContent = year;
+    </script>
+
+</body>
+</html>
